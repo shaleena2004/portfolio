@@ -1,0 +1,172 @@
+.projects {
+  padding: 100px 10%;
+  background: #f8fafc;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 42px;
+  color: #111827;
+  margin-bottom: 60px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 35px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  transition: 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.project-card:hover img {
+  transform: scale(1.05);
+}
+
+.project-card h3 {
+  font-size: 24px;
+  color: #111827;
+  margin: 20px 20px 10px;
+}
+
+/* ---------- Status Badges ---------- */
+
+.project-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 20px 18px;
+}
+
+.status {
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.individual {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.group {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* ---------- Description ---------- */
+
+.project-card p {
+  color: #555;
+  line-height: 1.7;
+  margin: 0 20px 20px;
+}
+
+/* ---------- Technologies ---------- */
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 20px 18px;
+}
+
+.tech span {
+  background: #ede9fe;
+  color: #7c3aed;
+  padding: 8px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ---------- Project Year ---------- */
+
+.project-year {
+  margin: 0 20px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #666;
+}
+
+/* ---------- Buttons ---------- */
+
+.project-buttons {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  margin-top: auto;
+}
+
+.project-buttons a {
+  flex: 1;
+}
+
+.project-buttons button {
+  width: 100%;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-buttons button:hover:not(:disabled) {
+  background: #5b21b6;
+}
+
+.project-buttons button:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+
+  .projects {
+    padding: 80px 6%;
+  }
+
+  .section-title {
+    font-size: 36px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-buttons {
+    flex-direction: column;
+  }
+
+}
